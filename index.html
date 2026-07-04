@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hariharan Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOP NAV (Unified) -->
+  <header class="navbar">
+    <button class="menu-trigger" id="openMenu" aria-controls="mobileMenu" aria-expanded="false">MENU</button>
+
+    <div class="logo">HARIHARAN</div>
+
+    <div class="contact-btn" id="contactBtn">CONNECT</div>
+  </header>
+
+  <div class="floating-contacts" aria-label="Quick contact links">
+    <a class="floating-link" href="https://wa.me/+919361471792" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H9l-4 3V7a4 4 0 0 1 4-4Z"></path></svg>
+    </a>
+    <a class="floating-link" href="https://signal.me/#p/+919361471792" target="_blank" rel="noreferrer" aria-label="Signal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h10a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4H9l-4 3V9a4 4 0 0 1 4-4Z"></path><path d="M9 9h6"></path><path d="M9 12h4"></path></svg>
+    </a>
+    <a class="floating-link" href="https://www.linkedin.com/in/hariharan-t-660449271" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path><path d="M5 10h2v8H5z"></path><path d="M10 10h2v1.1h.03c.3-.57 1.02-1.17 2.1-1.17 2.24 0 2.65 1.47 2.65 3.38V18h-2v-7.1c0-1.68-.03-3.84-2.34-3.84-2.34 0-2.7 1.83-2.7 3.72V18H10z"></path></svg>
+    </a>
+    <a class="floating-link" href="mailto:thehari.webdev@gmail.com" aria-label="Mail">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"></path><path d="m5 8 7 6 7-6"></path></svg>
+    </a>
+  </div>
+
+  <!-- MENU OVERLAY (single system for all devices) -->
+  <div class="menu-overlay" id="mobileMenu" aria-hidden="true">
+    <div class="menu-inner">
+      <div class="menu-top">
+        <div class="menu-title">HARIHARAN</div>
+        <button class="close-btn" id="closeMenu" aria-label="Close menu">CLOSE</button>
+      </div>
+
+      <nav class="menu-links">
+        <a href="#about" class="ml">ABOUT ME</a>
+        <a href="#work" class="ml">WORKS</a>
+        <a href="#service" class="ml">SERVICES</a>
+        <a href="#connect" class="ml">CONNECT</a>
+      </nav>
+
+      <div class="menu-meta">
+        <div class="contact-info"> <a href="mailto:thehari.webdev@gmail.com">thehari.webdev@gmail.com</a></div>
+        <div class="social-top">
+          <span><a href="https://github.com/hariharant128" target="_blank" rel="noreferrer" aria-label="GitHub">GITHUB</a></span>
+          <span><a href="https://www.linkedin.com/in/hariharan-t-660449271" target="_blank" rel="noreferrer" aria-label="LinkedIn">LINKEDIN</a></span>
+          <span><a href="https://wa.me/+919361471792" target="_blank" rel="noreferrer" aria-label="WhatsApp">WHATSAPP</a></span>
+          <span><a href="https://medium.com/@tylerdurdenwrites" target="_blank" rel="noreferrer" aria-label="Medium">MEDIUM</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+  <!-- Top Left Big Title + Image Right -->
+  <div class="hero-top">
+    <div>
+    <h1 class="hero-title">
+      WEB<br>DEVELOPER
+    </h1>
+     <!-- LOCATION TEXT -->
+     <p class="hero-based">BASED&nbsp;&nbsp;&nbsp;IN&nbsp;&nbsp;&nbsp;CHENNAI</p>
+
+     <div class="hero-services">
+    / WEB DEVELOPMENT<br>
+    / WEB APP DESIGN (UX/UI)<br>
+    / APP & PRODUCT DESIGN <br>
+    / BRAND IDENTITY DESIGN
+  </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="img-bg">
+        <div class="hero-img"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- SERVICES LIST UNDER IMAGE -->
+
+  <!-- CENTER DESCRIPTION -->
+  <p class="hero-desc">
+    I'M EXPERIENCED WEB AND UX/UI DESIGNER<br>
+    WHO DESIGN MEMORABLE WEB EXPERIENCES FOR<br>
+    BRANDS OF ALL SIZES
+  </p>
+
+  <!-- BOTTOM SPLIT: COLLAB LEFT | RECENT WORK RIGHT -->
+  <div class="hero-bottom">
+
+    <div class="hero-collab">
+      AVAILABLE FOR COLLABORATION ↘<br>
+      <span class="hero-email"><a href="">thehari.webdev@gmail.com</a></span>
+    </div>
+
+    <div class="hero-recent">
+      <span class="recent-label">RECENT WORK ↘</span><br>
+      <span class="recent-title"><a href="https://woodysinteriors.com/">WOODYS INTERIOR</a></span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================================
+     ABOUT ME SECTION
+==================================== -->
+<section class="about" id="about">
+
+  <!-- WHITE TITLE SECTION -->
+  <div class="about-top">
+    <div class="about-title-wrapper">
+  <h1 class="about-title">ABOUT ME</h1>
+  <div class="about-title-mask"></div>
+</div>
+
+  </div>
+
+  <!-- BLACK SCROLL / PIN SECTION -->
+  <div class="about-bottom">
+
+
+    <!-- SECOND SCREEN (REVEALED AFTER WIPE) -->
+    <div class="quote-after">
+
+      <h2 class="about-screen-title">I’M HARIHARAN</h2>
+
+      <div class="about-screen-flex">
+
+        <!-- WHY ME -->
+        <div class="screen-box">
+          <div class="screen-small-title">WHY ME</div>
+          <div class="glass-card">
+            <p class="screen-text">
+              I design and develop fast, scalable, and user-focused websites that balance aesthetics with performance. 
+              Every interface is built with clean code, intuitive navigation, responsive layouts, and accessibility in mind. 
+              From the first wireframe to deployment, I focus on creating digital experiences that are visually compelling, 
+              technically reliable, and aligned with your business goals. My approach combines modern development practices with 
+              thoughtful UI/UX decisions to deliver websites that not only look exceptional but also convert visitors into customers.
+            </p>
+          </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="screen-box">
+          <div class="screen-small-title">SKILLS</div>
+          <div class="skills-list">
+            <span class="skill-pill">REACT</span>
+            <span class="skill-pill">JAVASCRIPT</span>
+            <span class="skill-pill">NODE.JS</span>
+            <span class="skill-pill">TAILWIND</span>
+            <span class="skill-pill">EXPRESS.JS</span>
+            <span class="skill-pill">MONGODB</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">FIGMA</span>
+            <span class="skill-pill">CANVA</span>
+            <span class="skill-pill">GSAP</span>
+            <span class="skill-pill">NETWORKING</span>
+            <span class="skill-pill">CONTENT WRITING</span>
+            <span class="skill-pill">PRESENTATION BUILDING</span>
+            <span class="skill-pill">AI VIDEO CREATION</span>
+            <span class="skill-pill">AI PROMPTING</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  
+<!-- WORKS SECTION (robust version) -->
+<section class="works" id="work">
+  <h2 class="works-title">WORKS</h2>
+
+  <div class="works-grid">
+
+    <a href="project1.html" class="work-tile">
+      <img class="tile-img" src="img/iratax.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 1">
+      <div class="work-overlay"></div>
+      <div class="work-info">IRA Tax</div>
+    </a>
+
+    <a href="https://woodysinteriors.com/" class="work-tile">
+      <img class="tile-img" src="img/woodysinterior.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 2">
+      <div class="work-overlay"></div>
+      <div class="work-info">Interior Website</div>
+    </a>
+
+    <a href="https://hariharant128.github.io/Tylerdurden-Library/" class="work-tile">
+      <img class="tile-img" src="img/td-library.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 3">
+      <div class="work-overlay"></div>
+      <div class="work-info">Open Link Library</div>
+    </a>
+
+    <a href="https://hariharant128.github.io/Hariharan-Portfolio/" class="work-tile">
+      <img class="tile-img" src="img/pers-portfolio.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 4">
+      <div class="work-overlay"></div>
+      <div class="work-info">Personal Portfolio</div>
+    </a>
+
+    <a href="project5.html" class="work-tile">
+      <img class="tile-img" src="img/pers-blog.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 5">
+      <div class="work-overlay"></div>
+      <div class="work-info">Personal Blog</div>
+    </a>
+
+    <a href="project6.html" class="work-tile">
+      <img class="tile-img" src="img/sportbuy.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 6">
+      <div class="work-overlay"></div>
+      <div class="work-info">Sportbuy</div>
+    </a>
+
+     <a href="https://galaxy-interior.vercel.app/" class="work-tile">
+      <img class="tile-img" src="img/galaxyinterior.png"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22340%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%23ddd%22/></svg>'" 
+           alt="Project 6">
+      <div class="work-overlay"></div>
+      <div class="work-info">Sportbuy</div>
+    </a>
+
+  </div>
+</section>
+
+<section class="services" id="service">
+
+  <!-- TITLE WITH MASK -->
+  <div class="services-title-wrap">
+    <h2 class="services-title">SERVICES</h2>
+    <span class="services-title-mask"></span>
+  </div>
+
+  <!-- CARDS -->
+  <div class="services-track">
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>Web Development</h3>
+      <p>Modern, fast, and scalable websites.</p>
+    </article>
+
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>UI / UX Design</h3>
+      <p>User-focused interfaces and flows.</p>
+    </article>
+
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>Product Design</h3>
+      <p>Structure, usability, and clarity.</p>
+    </article>
+
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>App Design</h3>
+      <p>Mobile-first design systems.</p>
+    </article>
+
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>No-Code Solutions</h3>
+      <p>Fast MVPs and workflows.</p>
+    </article>
+
+    <article class="service-card">
+      <span class="icon">✚</span>
+      <h3>AI Ad Creation</h3>
+      <p>Creative ads with AI.</p>
+    </article>
+  </div>
+
+</section>
+
+
+<section class="connect" id="connect">
+
+  <div class="connect-wrapper">
+    
+    <h1 class="connect-title">
+      <span class="connect-small">LET’S START A CONVERSATION</span>
+      <span class="gsap-title">LET’S</span>
+      <span class="connect-small">WORK TOGETHER</span>
+      <span class="gsap-title">ON YOUR IDEA</span>
+    </h1>
+
+    <!-- FORM -->
+    <form class="connect-form gsap-form" id="contactForm">
+
+      <div class="form-group">
+        <label>YOUR NAME*</label>
+        <input type="text" name="name" required />
+      </div>
+
+      <div class="form-group">
+        <label>EMAIL*</label>
+        <input type="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label>MESSAGE</label>
+        <textarea name="message" rows="3"></textarea>
+      </div>
+
+      <!-- SEND BUTTON -->
+      <div class="form-submit">
+        <button type="submit" class="send-btn">
+          SEND MESSAGE
+        </button>
+      </div>
+
+    </form>
+
+    <!-- DIRECT MAIL -->
+    <a
+      class="direct-mail gsap-fade"
+      href="mailto:yourmail@example.com
+      ?subject=New%20Project%20Inquiry
+      &body=Hi%20Hariharan,%0A%0AI’d%20like%20to%20discuss%20a%20project.%0A%0AName:%0AEmail:%0AMessage:%0A">
+      DISCUSS THE PROJECT ↗
+    </a>
+
+  </div>
+
+</section>
+
+
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-name">HARIHARAN</div>
+      <div class="footer-meta">© 2025 — All rights reserved</div>
+    </div>
+  </footer>
+</body>
+</html>
